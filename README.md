@@ -1,116 +1,84 @@
-<div align="center">
+# 🐍 python-mini-projects
 
-# 🐍 Python Mini Projects — Coding Journey & Practice Lab
+![Python](https://shields.io)
+![Dependencies](https://shields.io)
+![Projects](https://shields.io)
+![Status](https://shields.io)
 
-[![Python Version](https://shields.io)](https://python.org)
-[![Projects Count](https://shields.io)](https://github.com)
-[![Focus](https://shields.io)](#)
-[![Maintained](https://shields.io)](#)
+## 📖 Introduction
 
-A structured collection of **15 hands-on Python mini-projects** documenting my coding journey—from foundational CLI games and logic builders to JSON persistence, regex validation, and CSV data analysis.
+Welcome to **python-mini-projects**—a structured collection of 14 standalone Python command-line utilities, data processors, and logic tools. Every project here is built purely with Python's standard library, focusing on clean logic, file persistence, and defensive error handling.
 
-</div>
+## 💡 Why I Made This
 
----
-
-## 🏷️ Repository Topics / Tags
-> *(Tip: Add these tags to your GitHub repo settings under **About -> Topics**)*
-`python` `python3` `mini-projects` `cli-apps` `automation` `beginner-to-intermediate` `json-storage` `regex` `data-analysis` `coding-journey`
+* **Practice Over Theory:** Reading syntax isn't enough; building real, working tools locks in core concepts like JSON serialization, regex validation, and state management.
+* **Clean Mono-Repo Architecture:** Instead of cluttering my GitHub profile with 15 separate micro-repositories, keeping them under one roof makes my progress easy to navigate and maintain.
+* **Zero-Dependency Mastery:** Pushing Python's built-in modules (`os`, `shutil`, `json`, `csv`, `re`, `datetime`) to their limits before relying on external frameworks.
 
 ---
 
-## 🗺️ Project Roadmap & Index (15 Projects)
-
-### 🎮 01. Games & Interactive Logic (`01-games-and-fun/`)
-
-| # | Project | Core Concepts & Modules | Status | Folder |
-| :-: | :--- | :--- | :-: | :-: |
-| **01** | **Number Guessing Game** | `random`, `while` loops, input validation | ✅ Done | [View](./01-games-and-fun/number-guessing-game) |
-| **02** | **Rock-Paper-Scissors** | Game loops, `random.choice()`, win/loss stats | 🚧 In Progress | [View](./01-games-and-fun/rock-paper-scissors) |
-| **03** | **Quiz App** | File handling, score tracking, dynamic question loading | ⏳ Planned | [View](./01-games-and-fun/quiz-app) |
-
-### 📋 02. Productivity & JSON Trackers (`02-productivity-and-trackers/`)
-
-| # | Project | Core Concepts & Modules | Status | Folder |
-| :-: | :--- | :--- | :-: | :-: |
-| **04** | **Expense Tracker** | Functions, lists/dicts, `json` save & load | ⏳ Planned | [View](./02-productivity-and-trackers/expense-tracker) |
-| **05** | **To-Do CLI** | CRUD operations, `json` persistence, interactive menu | ⏳ Planned | [View](./02-productivity-and-trackers/todo-cli) |
-| **06** | **Habit Tracker** | `datetime` module, streak calculation, `json` storage | ⏳ Planned | [View](./02-productivity-and-trackers/habit-tracker) |
-| **07** | **Contact Book** | Nested dictionaries, search, update & delete logic | ⏳ Planned | [View](./02-productivity-and-trackers/contact-book) |
-
-### 🛠️ 03. Utilities & Everyday Tools (`03-utilities-and-tools/`)
-
-| # | Project | Core Concepts & Modules | Status | Folder |
-| :-: | :--- | :--- | :-: | :-: |
-| **08** | **Timer / Stopwatch** | `time` module, countdown loops, keyboard interrupts | ✅ Done | [View](./03-utilities-and-tools/timer-stopwatch) |
-| **09** | **Simple Calculator** | Modular functions, operators, `ZeroDivisionError` handling | ⏳ Planned | [View](./03-utilities-and-tools/simple-calculator) |
-| **10** | **Unit Converter** | Dictionary-based mapping, `try/except` error handling | ⏳ Planned | [View](./03-utilities-and-tools/unit-converter) |
-| **11** | **File Organizer (CLI)** | `os` & `shutil` modules, automated extension sorting | ⏳ Planned | [View](./03-utilities-and-tools/file-organizer) |
-
-### 🔐 04. Security, Finance & Data (`04-data-and-security/`)
-
-| # | Project | Core Concepts & Modules | Status | Folder |
-| :-: | :--- | :--- | :-: | :-: |
-| **12** | **Password Strength Checker** | String methods, `re` (Regex), security scoring | ⏳ Planned | [View](./04-data-and-security/password-strength-checker) |
-| **13** | **Text Encryption Tool** | Caesar & substitution ciphers, ASCII/character shifting | ⏳ Planned | [View](./04-data-and-security/text-encryption-tool) |
-| **14** | **CSV Data Analyzer** | `csv` module, data cleaning, filtering & summary stats | ⏳ Planned | [View](./04-data-and-security/csv-data-analyzer) |
-| **15** | **Simple ATM Simulator** | PIN validation, balance state, deposit & withdrawal logic | ⏳ Planned | [View](./04-data-and-security/simple-atm-simulator) |
-
----
-
-## 📁 Repository Architecture
+## 📂 Repository Structure
 
 ```text
 python-mini-projects/
-├── 01-games-and-fun/
-│   ├── number-guessing-game/      # main.py + README.md
-│   ├── rock-paper-scissors/       # main.py + README.md
-│   └── quiz-app/                  # main.py + README.md
-├── 02-productivity-and-trackers/
-│   ├── expense-tracker/           # main.py + expenses.json + README.md
-│   ├── todo-cli/                  # main.py + tasks.json + README.md
-│   ├── habit-tracker/             # main.py + habits.json + README.md
-│   └── contact-book/              # main.py + contacts.json + README.md
-├── 03-utilities-and-tools/
-│   ├── timer-stopwatch/           # main.py + README.md
-│   ├── simple-calculator/         # main.py + README.md
-│   ├── unit-converter/            # main.py + README.md
-│   └── file-organizer/            # main.py + README.md
-├── 04-data-and-security/
-│   ├── password-strength-checker/ # main.py + README.md
-│   ├── text-encryption-tool/      # main.py + README.md
-│   ├── csv-data-analyzer/         # main.py + sample.csv + README.md
-│   └── simple-atm-simulator/      # main.py + README.md
+├── 01-countdown-timer/
+├── 02-number-guessing-game/
+├── 03-simple-calculator/
+├── 04-rock-paper-scissors/
+├── 05-unit-converter/
+├── 06-password-strength-checker/
+├── 07-text-encryption-tool/
+├── 08-quiz-app/
+├── 09-todo-cli/
+├── 10-expense-tracker/
+├── 11-contact-book/
+├── 12-habit-tracker/
+├── 13-simple-atm-simulator/
+├── 14-csv-data-analyzer/
 └── README.md
 ```
 
 ---
 
-## 🚀 How to Run Any Project
+## 🗂️ Project Index
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   cd python-mini-projects
-   ```
-
-2. **Navigate to a project folder and run `main.py`:**
-   ```bash
-   cd 01-games-and-fun/number-guessing-game
-   python main.py
-   ```
-   *(All projects use Python's built-in standard library—no heavy external installations required!)*
-
----
-
-## 📈 Skills Covered Across This Repo
-* **Core Logic:** Loops, conditionals, modular functions, nested data structures
-* **Data Persistence:** Reading and writing structured data with `json` and `csv`
-* **Defensive Coding:** Input validation, `try/except` blocks, edge-case handling
-* **Standard Library Mastery:** `os`, `shutil`, `re`, `random`, `time`, `datetime`
+| # | Project | Core Implementation | Status |
+| :-: | :--- | :--- | :-: |
+| **01** | [`01-countdown-timer`](./01-countdown-timer) | Precision interval tracking and keyboard interrupt handling via `time` | Complete |
+| **02** | [`02-number-guessing-game`](./02-number-guessing-game) | Binary-style feedback loop with `random` and input sanitization | Complete |
+| **03** | [`03-simple-calculator`](./03-simple-calculator) | Modular arithmetic dispatch with `ZeroDivisionError` handling | Planned |
+| **04** | [`04-rock-paper-scissors`](./04-rock-paper-scissors) | Game state loop with session win/loss ratio telemetry | In Progress |
+| **05** | [`05-unit-converter`](./05-unit-converter) | Lookup-table conversion engine with strict input exception handling | Planned |
+| **06** | [`06-password-strength-checker`](./06-password-strength-checker) | Entropy scoring and pattern validation using `re` | Planned |
+| **07** | [`07-text-encryption-tool`](./07-text-encryption-tool) | Caesar and substitution cipher algorithms with ASCII shifting | Planned |
+| **08** | [`08-quiz-app`](./08-quiz-app) | External file parsing and dynamic score evaluation | Planned |
+| **09** | [`09-todo-cli`](./09-todo-cli) | Interactive CRUD task manager backed by local JSON storage | Planned |
+| **10** | [`10-expense-tracker`](./10-expense-tracker) | Ledger management with persistent `json` serialization | Planned |
+| **11** | [`11-contact-book`](./11-contact-book) | Nested dictionary indexing with full search, update, and delete operations | Planned |
+| **12** | [`12-habit-tracker`](./12-habit-tracker) | Streak calculation and date delta tracking via `datetime` and `json` | Planned |
+| **13** | [`13-simple-atm-simulator`](./13-simple-atm-simulator) | State management, PIN authentication, and transaction validation | Planned |
+| **14** | [`14-csv-data-analyzer`](./14-csv-data-analyzer) | Stream parsing, data sanitization, filtering, and aggregation via `csv` | Planned |
+|
 
 ---
 
-<div align="center">
-  Built with 💻 & ☕ by <a href="https://github.com"><b>Sufyan</b></a> — Documenting progress one script at a time.
-</div>
+## 🚀 Quickstart
+
+All projects run natively on **Python 3.10+** with zero third-party `pip` dependencies.
+
+```bash
+# Clone the repository
+git clone https://github.com
+cd python-mini-projects
+
+# Execute any project
+python3 01-countdown-timer/main.py
+```
+
+---
+
+## 🏷️ Recommended GitHub Topics
+Add these under **About → Topics** on your repository sidebar:
+```text
+python python3 cli automation standard-library json regex data-processing
+```
